@@ -1,11 +1,19 @@
 # Case Factory release roadmap
 
-- [x] Public GitHub repository and overview
-- [ ] Confirm name and trademark clearance
-- [ ] Audit third-party skill, fonts, icons, and image licensing
-- [ ] Test Pro v4.8 installation and outputs end-to-end
-- [ ] Produce three permission-cleared, high-quality showcase examples
-- [ ] Publish Gumroad listing and add its verified URL to README
-- [ ] Publish tagged release notes and update policy
+## Completed
 
-**Important:** The paid engine is not part of this public repository.
+- [x] Public repository and product documentation
+- [x] Gumroad product launched as Pro 1.0 / engine v4.8
+- [x] Public website and archived concept showcase
+- [x] Maintained v5.3 skill inspected and public version documentation updated
+
+## Still to verify or deliver
+
+- [ ] Package and verify a commercial v5.3 delivery archive
+- [ ] Update Gumroad files and document the upgrade policy
+- [ ] Produce a new complete v5.3 showcase with its acceptance evidence
+- [ ] Cross-host installation and tool-capability testing
+- [ ] Comprehensive dependency, asset-rights and name-clearance review
+- [ ] Publish permission-cleared downloadable examples where appropriate
+
+The complete paid engine remains separately distributed. Documentation publication alone does not complete the unchecked items.

@@ -1,38 +1,37 @@
 # Example prompts
 
-Case Factory turns a creative brief into a portfolio-ready concept presentation.
+These prompts target the maintained v5.3 workflow. Invoke the name declared by your installed package; current v5.3 uses `behance-studio`.
 
-## 1. Original brand + digital product
+## Complete original product
 
-```
-Use Case Factory in complete mode.
-Create an original premium fitness brand with a distinctive visual identity,
-a responsive official website, an app experience, a coherent design system,
-and five or more realistic contextual mockups.
-Deliver a single responsive HTML case study.
-Label the work as an independent concept project.
-```
-
-## 2. App redesign
-
-```
-Use Case Factory to explore three visual directions for a productivity app redesign.
-Prioritize information architecture, distinct real user tasks, and a connected
-6–8-screen journey. Produce a project-specific design.md, responsive HTML
-case study, and design system showcase. Do not invent user research findings.
+```text
+Use behance-studio / Case Factory in complete mode.
+Create an original specialty coffee brand and connected digital product.
+Develop three distinct directions before choosing a visual language.
+Complete the brand, website, App, photographic applications and design system.
+Review three task-distinct App screens before expansion and device compositing.
+Publish a responsive case study to a private ChatGPT Site.
+Label fictional data and independent concept work; invent no research outcomes.
 ```
 
-## 3. Turn supplied assets into a showcase
+## Present my supplied work
 
+```text
+Use Case Factory with my supplied logo, screenshots and notes.
+Preserve my work and distinguish new proposals from supplied material.
+Build a coherent editorial case study with readable UI, contextual applications,
+credits and evidence-based scope. Publish to a private Site.
+Ask only for essential missing inputs.
 ```
-Use Case Factory with my attached logo, screenshots, and brand assets.
-Preserve my original design and distinguish any newly proposed additions.
-Create a coherent editorial case study with readable UI, contextual mockups,
-and clear credits. Ask only if an essential input is missing.
+
+## Offline presentation
+
+```text
+Use Case Factory with my project brief. Deliver a self-contained responsive HTML
+case study for offline use instead of a hosted Site. Preserve the complete-mode
+quality requirements. Verify images, desktop/mobile layout and key interactions.
 ```
 
-## Expected output
+## View actual output
 
-A complete-mode project targets original brand identity, 3–4 substantial website views, 6–8 app screens, 5–7 contextual mockup compositions, and a responsive HTML case study. Exact execution depends on available agent tools.
-
-**Note:** These are prompts, not proof of tested outputs. Example screenshots will be added only after real end-to-end runs.
+[Feishu / Context in motion](https://case-factory-studio.ryanwei0815.chatgpt.site/showcase/feishu/) is an archived independent concept. It is not commissioned or endorsed work, a bundled template, or evidence of v5.3 performance. Its original generation prompt and timing were not retained.

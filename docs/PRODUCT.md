@@ -1,33 +1,30 @@
-# Case Factory Pro
+# Case Factory product scope
 
-**Make work worth showing.**
+Case Factory supports designers and makers creating original design concepts or presenting supplied design work. Current maintained version: **v5.3**.
 
-Case Factory is a creative-direction skill that helps AI agents turn an idea or supplied design assets into a coherent, portfolio-ready design case study.
+## Complete-mode requirements
 
-## Designed for
+| Area | Target scope |
+| --- | --- |
+| Identity | Original standalone symbol, wordmark, lockup, monochrome and small-use checks, unless supplied identity or explicit scope takes precedence |
+| Website | 3–4 substantial task views with desktop/mobile evidence |
+| App | 6–8 distinct task screens; review three key rendered screens first |
+| Devices | Readable front-facing iPhone and separate photoreal contextual composition; assess an iPhone Duo concept for meaningful foldable value |
+| Brand photography | 5–7 independent scenes across at least four practical uses; device mockups counted separately |
+| System | Icons, Foundations, Actions, Forms, Navigation, Display, Feedback, Overlays; domain patterns and labeled extensions |
+| Presentation | 12–16 editorial sections, responsive case study, project manifest |
+| Acceptance | Real rendered evidence, responsive checks, interaction checks, exact screen/mockup revision mapping, repair and re-render |
 
-UX/UI designers, brand designers, creative technologists, and independent makers who need a stronger presentation of original work.
+Focused module requests follow their module scope. The counts describe production requirements, not guaranteed quality or proof of completion. If a required gate is blocked, the output must be labeled work in progress.
 
-## Core workflow
+## Delivery and execution
 
-1. Define the brief and compare three materially different visual directions.
-2. Establish a project-specific design language.
-3. Design connected brand, website, and app experiences.
-4. Build a curated component and icon showcase.
-5. Produce contextual mockups and an editorial responsive HTML case study.
-6. Review layout, consistency, content and mobile quality.
+Default to ChatGPT Sites, private for new Sites; preserve an existing audience. Standalone HTML is available for explicit offline requests or as a disclosed fallback when hosting cannot complete.
 
-## Pro package
+Masterpiece Optimized retains the inherited quality gates. Phase-scoped reading and shared components reduce redundant work; no measured token, cost, speed, or quality-parity claim is made.
 
-Engine v4.8, SKILL.md, 13 reference guides, agent configuration, icon asset, and brief selection script.
+## Commercial boundary
 
-## Before purchasing
+The complete paid engine is not in this repository. Gumroad launched with Pro 1.0 / engine v4.8; current v5.3 development and public documentation do not establish that the commercial ZIP has been updated. No new price, entitlement, or upgrade policy is announced here.
 
-- Requires a compatible AI agent with relevant file-generation tools.
-- The frontend-design companion must be installed separately when required.
-- Optional Stageshow integration is not bundled.
-- Quality and available outputs depend on the agent environment.
-- This is a skill/workflow package, not a hosted SaaS or guaranteed one-click app builder.
-- The complete paid skill is not in this public repository.
-
-**Status:** Pre-launch. Licensing, name clearance, and end-to-end tests are still pending.
+This is an agent workflow package, not a hosted generation SaaS. Agent compatibility, tool access, third-party rights, and actual output review remain necessary. Trademark clearance and a comprehensive dependency audit are not claimed.
